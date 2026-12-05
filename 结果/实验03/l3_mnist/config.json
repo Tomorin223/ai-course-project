@@ -1,0 +1,16 @@
+{
+  "epochs": 5,
+  "lr": 0.001,
+  "batch_size": 32,
+  "seed": 42,
+  "device": "cpu",
+  "out": "C:/Users/lenovo/WorkBuddy/2026-11-21-08-09-51/实验03_提交/results/l3_mnist",
+  "smoke": false,
+  "dataset": "mnist",
+  "hidden": 16,
+  "data_root": "C:/Users/lenovo/WorkBuddy/2026-11-21-08-09-51/data",
+  "download": true,
+  "train_limit": 5000,
+  "python": "3.13.14",
+  "torch": "2.15.0+cpu"
+}

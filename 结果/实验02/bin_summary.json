@@ -1,0 +1,56 @@
+[
+  {
+    "name": "l2_bin_base",
+    "best_epoch": 30,
+    "train_loss": 0.3712725047270457,
+    "val_loss": 0.3647873663902283,
+    "test_loss": 0.35028223276138304,
+    "test_accuracy": 0.91,
+    "confusion": [
+      [
+        88,
+        9
+      ],
+      [
+        9,
+        94
+      ]
+    ]
+  },
+  {
+    "name": "l2_bin_lr",
+    "best_epoch": 30,
+    "train_loss": 0.24915138085683186,
+    "val_loss": 0.24861757397651674,
+    "test_loss": 0.2120714819431305,
+    "test_accuracy": 0.925,
+    "confusion": [
+      [
+        92,
+        5
+      ],
+      [
+        10,
+        93
+      ]
+    ]
+  },
+  {
+    "name": "l2_bin_batch",
+    "best_epoch": 30,
+    "train_loss": 0.46292304396629336,
+    "val_loss": 0.4462128245830536,
+    "test_loss": 0.4533414053916931,
+    "test_accuracy": 0.845,
+    "confusion": [
+      [
+        77,
+        20
+      ],
+      [
+        11,
+        92
+      ]
+    ]
+  }
+]

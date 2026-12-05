@@ -1,0 +1,56 @@
+[
+  {
+    "name": "l2_reg_base",
+    "best_epoch": 14,
+    "train_loss": 0.038221627672513324,
+    "val_loss": 0.037578699663281444,
+    "test_loss": 0.03755140587687492,
+    "test_accuracy": null,
+    "confusion": [
+      [
+        0,
+        0
+      ],
+      [
+        0,
+        0
+      ]
+    ]
+  },
+  {
+    "name": "l2_reg_lr",
+    "best_epoch": 20,
+    "train_loss": 0.03880557512243589,
+    "val_loss": 0.038250218108296395,
+    "test_loss": 0.03830632492899895,
+    "test_accuracy": null,
+    "confusion": [
+      [
+        0,
+        0
+      ],
+      [
+        0,
+        0
+      ]
+    ]
+  },
+  {
+    "name": "l2_reg_batch",
+    "best_epoch": 30,
+    "train_loss": 0.07071472485860189,
+    "val_loss": 0.06043591320514679,
+    "test_loss": 0.06683812573552132,
+    "test_accuracy": null,
+    "confusion": [
+      [
+        0,
+        0
+      ],
+      [
+        0,
+        0
+      ]
+    ]
+  }
+]
